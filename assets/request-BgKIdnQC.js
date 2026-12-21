@@ -1,0 +1,1 @@
+async function e(e,t=`GET`,n=null,r=null,i={}){throw Error(`备份模式禁止运行时 API 请求`)}export{e as t};
