@@ -5,9 +5,9 @@
   <link rel="self" type="application/atom+xml" href="https://janfeise.github.io/blog-backup/atom.xml" />
   <subtitle>浮生世，片刻光阴</subtitle>
   <id>https://janfeise.github.io/blog-backup/</id>
-  <updated>2026-12-18T07:44:04Z</updated>
+  <updated>2026-12-23T08:13:56Z</updated>
   <dc:creator>Tilex</dc:creator>
-  <dc:date>2026-12-18T07:44:04Z</dc:date>
+  <dc:date>2026-12-23T08:13:56Z</dc:date>
   <entry>
     <title>AI 轰炸数学界始末.md</title>
     <link rel="alternate" href="https://janfeise.github.io/blog-backup/article/79" />
@@ -15,7 +15,7 @@
       <name>Tilex</name>
     </author>
     <id>https://janfeise.github.io/blog-backup/article/79</id>
-    <updated>2026-12-18T07:44:04Z</updated>
+    <updated>2026-12-23T08:13:56Z</updated>
     <published>2026-12-18T07:30:17Z</published>
     <content type="text/markdown"># AI 轰炸数学界始末
 ![image-20261218154302336](/blog-backup/blog-images/2026/12/18/image-20261218154302336.png)
@@ -186,7 +186,9 @@ OpenAI 公开一篇 145 页的手稿及配套 Lean 证明，沿另一条路线�
 | 伯奇和斯温纳顿–戴尔猜想（BSD 猜想） | 尚未解决（Unsolved） | — | — |
 | 杨–米尔斯理论的存在性与质量间隙 | 尚未解决（Unsolved） | — | — |
 
-&gt; [OpenAI 数学研究仓库](https://github.com/openai/math) · [七大千禧年难题官方状态](https://www.claymath.org/millennium-problems/) · [官方评奖规则](https://www.claymath.org/millennium-problems/rules/)</content>
+&gt; [OpenAI 数学研究仓库](https://github.com/openai/math) · [七大千禧年难题官方状态](https://www.claymath.org/millennium-problems/) · [官方评奖规则](https://www.claymath.org/millennium-problems/rules/)
+
+……未完</content>
     <dc:creator>Tilex</dc:creator>
     <dc:date>2026-12-18T07:30:17Z</dc:date>
   </entry>
