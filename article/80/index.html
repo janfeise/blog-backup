@@ -1,0 +1,302 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <link rel="icon" href="/blog-backup/favicon.ico">
+    <link rel="alternate" type="application/atom+xml" title="Tilex Blog" href="/blog-backup/atom.xml">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin="">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/lxgwwenkai-regular.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tilex Blog</title>
+    <script type="module" crossorigin="" src="/blog-backup/assets/app-BxdfGcFS.js"></script>
+    <link rel="modulepreload" crossorigin="" href="/blog-backup/assets/SiteLink-D8n7JO-4.js">
+    <link rel="modulepreload" crossorigin="" href="/blog-backup/assets/request-BgKIdnQC.js">
+    <link rel="stylesheet" crossorigin="" href="/blog-backup/assets/app-BBT6GeLN.css">
+  <link rel="modulepreload" crossorigin="" href="/blog-backup/assets/ArticleView-Bku_OrAa.js"><link rel="stylesheet" href="/blog-backup/assets/ArticleView-DI9E-m1d.css"><link rel="modulepreload" crossorigin="" href="/blog-backup/assets/classicLayout-2b6TV8Lo.js"><link rel="modulepreload" crossorigin="" href="/blog-backup/assets/Nav-B8L8Q634.js"><link rel="stylesheet" href="/blog-backup/assets/Nav-CIomYlXg.css"><link rel="modulepreload" crossorigin="" href="/blog-backup/assets/SiteLink-D8n7JO-4.js"><link rel="modulepreload" crossorigin="" href="/blog-backup/assets/MarkdownRenderer-BH48tToH.js"><link rel="stylesheet" href="/blog-backup/assets/MarkdownRenderer-DlW5sBal.css"><link rel="modulepreload" crossorigin="" href="/blog-backup/assets/SiteFooter-BUjbVFWa.js"><link rel="stylesheet" href="/blog-backup/assets/SiteFooter-Bv3ACPFl.css"></head>
+  <body>
+    <div id="app" data-server-rendered="true"><div class="site site--moss site--article" data-v-62fe0868=""><!--[--><!--[--><div class="nav flex nav__top nav--moss nav--classic" style="" data-v-747263ed=""><div class="nav__brand nav__top--logo" data-v-747263ed=""><a href="/blog-backup/" class="nav__logo-link" data-v-747263ed=""><!--[-->Tilex Blog<!--]--></a></div><!--[--><!--]--><a href="/blog-backup/archive/" class="nav__archive" aria-label="进入归档" data-v-747263ed=""><!--[--><span class="nav__archive-icon" aria-hidden="true" data-v-747263ed=""></span><!--]--></a><button class="nav__menu-btn" type="button" aria-label="打开导航菜单" aria-controls="top-nav-menu" aria-expanded="false" data-v-747263ed=""><span class="nav__menu-icon" aria-hidden="true" data-v-747263ed=""></span></button><!----><nav id="top-nav-menu" class="nav__links nav__top-menu" aria-label="站点导航" data-v-747263ed=""><div class="nav__top-main" data-v-747263ed=""><!--[--><a href="/blog-backup/" class="nav__top-link" data-v-747263ed=""><!--[-->首页<!--]--></a><a href="/blog-backup/space/" class="nav__top-link" data-v-747263ed=""><!--[-->空间<!--]--></a><!--]--></div><div class="nav__top-minor" data-v-747263ed=""><!--[--><span class="nav__top-item" data-v-747263ed=""><!----><a href="/blog-backup/archive/" class="nav__top-link nav__top-link--minor" data-v-747263ed=""><!--[-->归档<!--]--></a></span><span class="nav__top-item" data-v-747263ed=""><span class="nav__top-slash" aria-hidden="true" data-v-747263ed="">/</span><a href="/blog-backup/links/" class="nav__top-link nav__top-link--minor" data-v-747263ed=""><!--[-->友链<!--]--></a></span><!--]--><span class="nav__top-item" data-v-747263ed=""><span class="nav__top-slash" aria-hidden="true" data-v-747263ed="">/</span><span class="nav__drop" data-v-747263ed=""><button class="nav__drop-btn" type="button" aria-controls="nav-more-links" aria-expanded="false" data-v-747263ed=""> 更多 <span class="nav__drop-icon" aria-hidden="true" data-v-747263ed=""></span></button></span></span><!----></div></nav><!----><!----></div><main class="classic-layout"><!--[--><div class="article-layout"><section class="article-layout__content"><!--[--><article class="article-container" data-v-bf07352b=""><header class="article-header" data-v-bf07352b=""><h1 class="article-header__title" data-v-bf07352b="">数据库触发器</h1><div class="article-header__meta" data-v-bf07352b=""><span class="article-header__item" data-v-bf07352b=""><time datetime="2026-12-25T20:05:11" data-v-bf07352b="">2026.12.25</time> 发布 </span><span class="article-header__item" data-v-bf07352b="">22 分钟阅读</span><span class="article-header__item" data-v-bf07352b=""> 更新于 <time datetime="2026-12-26T15:06:47" data-v-bf07352b="">2026.12.26</time></span></div></header><div class="markdown-renderer" data-v-bf07352b="" data-v-6da4a451=""><!----><div class="markdown-container markdown-renderer__container" data-v-6da4a451=""><div class="markdown-content-wrapper markdown-renderer__wrapper" data-v-6da4a451=""><div class="markdown-content markdown-renderer__body" data-v-6da4a451=""><p>触发器，当数据库中表或数据发生变化时，自动触发</p>
+<p>由两个核心元素组成：</p>
+<ul>
+<li>触发条件：什么时候触发？</li>
+<li>执行逻辑：触发后执行什么？</li>
+</ul>
+<h2 id="背景-友链模块自动记录邮件通知数据"><a href="#背景-友链模块自动记录邮件通知数据" class="anchor-link">#</a> 背景：友链模块自动记录邮件通知数据</h2>
+<p>在当前的博客中，友链填写了申请表单后，数据库中友链表会记录这条数据，而另外一个邮件通知表则是通过触发器自动生成数据的</p>
+<figure class="gallery gallery--single"><img src="/blog-backup/blog-images/2026/12/25/image-20261225191117578.png" alt="image-20261225191117578"></figure>
+<ul>
+<li><code>friend_links</code>，保存友链业务数据。</li>
+<li><code>link_notices</code>，保存邮件通知任务。</li>
+</ul>
+<h2 id="使用触发器"><a href="#使用触发器" class="anchor-link">#</a> 使用触发器</h2>
+<p>运行下方的 sql 即可创建触发器</p>
+
+      <div class="md-editor-code" data-language="sql">
+        <div class="md-editor-code-head">
+          <div class="md-editor-code-flag" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="md-editor-code-action">
+            <span class="md-editor-code-lang">sql</span>
+            <button class="md-editor-copy-button" data-code="CREATE%20TRIGGER%20tilex_blog.trg_link_apply%0AAFTER%20INSERT%20ON%20tilex_blog.friend_links%0AFOR%20EACH%20ROW%0AINSERT%20INTO%20tilex_blog.link_notices%20(link_id%2C%20kind)%0ASELECT%20NEW.id%2C%201%20FROM%20DUAL%0AWHERE%20NEW.source%20%3D%200%20AND%20NEW.status%20%3D%200%3B%0A">复制代码</button>
+          </div>
+        </div>
+        <pre><code class="language-sql"><span class="hljs-keyword">CREATE</span> <span class="hljs-keyword">TRIGGER</span> tilex_blog.trg_link_apply
+AFTER <span class="hljs-keyword">INSERT</span> <span class="hljs-keyword">ON</span> tilex_blog.friend_links
+<span class="hljs-keyword">FOR</span> <span class="hljs-keyword">EACH</span> <span class="hljs-type">ROW</span>
+<span class="hljs-keyword">INSERT INTO</span> tilex_blog.link_notices (link_id, kind)
+<span class="hljs-keyword">SELECT</span> NEW.id, <span class="hljs-number">1</span> <span class="hljs-keyword">FROM</span> DUAL
+<span class="hljs-keyword">WHERE</span> NEW.source <span class="hljs-operator">=</span> <span class="hljs-number">0</span> <span class="hljs-keyword">AND</span> NEW.status <span class="hljs-operator">=</span> <span class="hljs-number">0</span>;
+</code></pre>
+      </div>
+    
+<figure class="gallery gallery--single"><img src="/blog-backup/blog-images/2026/12/25/image-20261225191933306.png" alt="image-20261225191933306"></figure>
+<h2 id="基本语法"><a href="#基本语法" class="anchor-link">#</a> 基本语法</h2>
+
+      <div class="md-editor-code" data-language="sql">
+        <div class="md-editor-code-head">
+          <div class="md-editor-code-flag" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="md-editor-code-action">
+            <span class="md-editor-code-lang">sql</span>
+            <button class="md-editor-copy-button" data-code="CREATE%20TRIGGER%20trigger_name%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20--%20%E5%88%9B%E5%BB%BA%E8%A7%A6%E5%8F%91%E5%99%A8%EF%BC%9A%E6%8C%87%E5%AE%9A%E8%A7%A6%E5%8F%91%E5%99%A8%E5%90%8D%E7%A7%B0%0A%7BBEFORE%20%7C%20AFTER%7D%20%7BINSERT%20%7C%20UPDATE%20%7C%20DELETE%7D%20%20%20%20%20%20%20--%20%E8%A7%A6%E5%8F%91%E6%97%B6%E6%9C%BA%E4%B8%8E%E8%A7%A6%E5%8F%91%E4%BA%8B%E4%BB%B6%0AON%20table_name%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20--%20%E7%9B%91%E5%90%AC%E7%9A%84%E8%A1%A8%EF%BC%9A%E5%93%AA%E5%BC%A0%E8%A1%A8%E5%8F%98%E5%8C%96%E4%BA%86%E4%BC%9A%E8%A7%A6%E5%8F%91%EF%BC%9F%0AFOR%20EACH%20ROW%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20--%20%E8%A1%8C%E7%BA%A7%E8%A7%A6%E5%8F%91%E5%99%A8%EF%BC%9A%E6%AF%8F%E5%BD%B1%E5%93%8D%E4%B8%80%E8%A1%8C%E6%89%A7%E8%A1%8C%E4%B8%80%E6%AC%A1%0ABEGIN%0A%20%20%20%20--%20%E8%A7%A6%E5%8F%91%E5%99%A8%E9%80%BB%E8%BE%91%0A%20%20%20%20--%20NEW.column%EF%BC%9A%E5%BC%95%E7%94%A8%E6%96%B0%E5%80%BC%EF%BC%9BOLD.column%EF%BC%9A%E5%BC%95%E7%94%A8%E6%97%A7%E5%80%BC%0AEND%3B%0A">复制代码</button>
+          </div>
+        </div>
+        <pre><code class="language-sql"><span class="hljs-keyword">CREATE</span> <span class="hljs-keyword">TRIGGER</span> trigger_name                       <span class="hljs-comment">-- 创建触发器：指定触发器名称</span>
+{BEFORE <span class="hljs-operator">|</span> AFTER} {<span class="hljs-keyword">INSERT</span> <span class="hljs-operator">|</span> <span class="hljs-keyword">UPDATE</span> <span class="hljs-operator">|</span> <span class="hljs-keyword">DELETE</span>}       <span class="hljs-comment">-- 触发时机与触发事件</span>
+<span class="hljs-keyword">ON</span> table_name                                     <span class="hljs-comment">-- 监听的表：哪张表变化了会触发？</span>
+<span class="hljs-keyword">FOR</span> <span class="hljs-keyword">EACH</span> <span class="hljs-type">ROW</span>                                      <span class="hljs-comment">-- 行级触发器：每影响一行执行一次</span>
+<span class="hljs-keyword">BEGIN</span>
+    <span class="hljs-comment">-- 触发器逻辑</span>
+    <span class="hljs-comment">-- NEW.column：引用新值；OLD.column：引用旧值</span>
+<span class="hljs-keyword">END</span>;
+</code></pre>
+      </div>
+    
+<p>在 触发器 中通常会使用，<code>old</code>、<code>new</code>，AI 在编写触发器代码时会补充 <code>DUAL</code>，那么各自表示什么呢？</p>
+
+      <div class="md-editor-code" data-language="sql">
+        <div class="md-editor-code-head">
+          <div class="md-editor-code-flag" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="md-editor-code-action">
+            <span class="md-editor-code-lang">sql</span>
+            <button class="md-editor-copy-button" data-code="CREATE%20TRIGGER%20tilex_blog.trg_link_apply%0AAFTER%20INSERT%20ON%20tilex_blog.friend_links%0AFOR%20EACH%20ROW%0AINSERT%20INTO%20tilex_blog.link_notices%20(link_id%2C%20kind)%0ASELECT%20NEW.id%2C%201%20FROM%20DUAL%09%09%09%09%09--%20new%20%E8%A1%A8%E7%A4%BA%E4%BB%80%E4%B9%88%EF%BC%9F%0AWHERE%20NEW.source%20%3D%200%20AND%20NEW.status%20%3D%200%3B%09--%20new%20%E8%A1%A8%E7%A4%BA%E4%BB%80%E4%B9%88%EF%BC%9F%0A">复制代码</button>
+          </div>
+        </div>
+        <pre><code class="language-sql"><span class="hljs-keyword">CREATE</span> <span class="hljs-keyword">TRIGGER</span> tilex_blog.trg_link_apply
+AFTER <span class="hljs-keyword">INSERT</span> <span class="hljs-keyword">ON</span> tilex_blog.friend_links
+<span class="hljs-keyword">FOR</span> <span class="hljs-keyword">EACH</span> <span class="hljs-type">ROW</span>
+<span class="hljs-keyword">INSERT INTO</span> tilex_blog.link_notices (link_id, kind)
+<span class="hljs-keyword">SELECT</span> NEW.id, <span class="hljs-number">1</span> <span class="hljs-keyword">FROM</span> DUAL					<span class="hljs-comment">-- new 表示什么？</span>
+<span class="hljs-keyword">WHERE</span> NEW.source <span class="hljs-operator">=</span> <span class="hljs-number">0</span> <span class="hljs-keyword">AND</span> NEW.status <span class="hljs-operator">=</span> <span class="hljs-number">0</span>;	<span class="hljs-comment">-- new 表示什么？</span>
+</code></pre>
+      </div>
+    
+<ol>
+<li><code>old</code>和<code>new</code> 与触发更改的行数据有关，如：若有用户提交了一条友链申请，<code>friend_links </code> 表会产生以下记录</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>id</th>
+<th>name</th>
+<th>email</th>
+<th>source</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1001</td>
+<td>小明的博客</td>
+<td><a href="mailto:demo@example.com">demo@example.com</a></td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p>此时，触发器中的 <code>new</code> 便表示这行数据，与 <code>old</code> 的区别是：</p>
+<ul>
+<li><code>NEW</code> 表示 <code>friend_links</code> 表中<strong>新插入/更新后的那一行</strong>；</li>
+<li><code>OLD</code> 表示 <code>friend_links</code> 表中<strong>更新前/删除前的那一行</strong>。</li>
+</ul>
+<p>两者都是触发条件监听的表 <code>friend_links</code> 新插入行的列值，与执行时 <code>link_notices</code> 表无关；在不同事件下两者可用性存在差别：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">事件</th>
+<th style="text-align:left"><code>NEW</code></th>
+<th style="text-align:left"><code>OLD</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><code>INSERT</code></td>
+<td style="text-align:left">可用，表示新插入行</td>
+<td style="text-align:left"><strong>不可用</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><code>UPDATE</code></td>
+<td style="text-align:left">可用，表示更新后新行（更新后的数据）</td>
+<td style="text-align:left">可用，表示更新前旧行（更新前的数据）</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>DELETE</code></td>
+<td style="text-align:left"><strong>不可用</strong></td>
+<td style="text-align:left">可用，表示被删除行</td>
+</tr>
+</tbody>
+</table>
+<p>当前触发器是 <code>AFTER INSERT</code> 后触发，所以只有 <code>NEW</code>，没有 <code>OLD</code></p>
+<ol start="2">
+<li><code>DUAL</code> 是一个虚拟表，通常可以省略，AI 编写触发器代码时为了满足 <code>SELECT ... FROM ...</code> 的写法时，一般会补上</li>
+</ol>
+<h2 id="insert-select-写法"><a href="#insert-select-写法" class="anchor-link">#</a> <code>INSERT ... SELECT</code>  写法</h2>
+<p>触发器的执行逻辑是：</p>
+
+      <div class="md-editor-code" data-language="sql">
+        <div class="md-editor-code-head">
+          <div class="md-editor-code-flag" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="md-editor-code-action">
+            <span class="md-editor-code-lang">sql</span>
+            <button class="md-editor-copy-button" data-code="--%20CREATE%20TRIGGER%20tilex_blog.trg_link_apply%0A--%20AFTER%20INSERT%20ON%20tilex_blog.friend_links%0A--%20FOR%20EACH%20ROW%0AINSERT%20INTO%20tilex_blog.link_notices%20(link_id%2C%20kind)%0ASELECT%20NEW.id%2C%201%20FROM%20DUAL%0AWHERE%20NEW.source%20%3D%200%20AND%20NEW.status%20%3D%200%3B%0A">复制代码</button>
+          </div>
+        </div>
+        <pre><code class="language-sql"><span class="hljs-comment">-- CREATE TRIGGER tilex_blog.trg_link_apply</span>
+<span class="hljs-comment">-- AFTER INSERT ON tilex_blog.friend_links</span>
+<span class="hljs-comment">-- FOR EACH ROW</span>
+<span class="hljs-keyword">INSERT INTO</span> tilex_blog.link_notices (link_id, kind)
+<span class="hljs-keyword">SELECT</span> NEW.id, <span class="hljs-number">1</span> <span class="hljs-keyword">FROM</span> DUAL
+<span class="hljs-keyword">WHERE</span> NEW.source <span class="hljs-operator">=</span> <span class="hljs-number">0</span> <span class="hljs-keyword">AND</span> NEW.status <span class="hljs-operator">=</span> <span class="hljs-number">0</span>;
+</code></pre>
+      </div>
+    
+<p><code>inset</code> 语句常见的写法是：<strong><code>INSERT ... VALUES</code></strong>，用于插入<strong>明确的一行常量或变量值</strong>：</p>
+
+      <div class="md-editor-code" data-language="sql">
+        <div class="md-editor-code-head">
+          <div class="md-editor-code-flag" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="md-editor-code-action">
+            <span class="md-editor-code-lang">sql</span>
+            <button class="md-editor-copy-button" data-code="INSERT%20INTO%20tilex_blog.link_notices%20(link_id%2C%20kind)%0AVALUES%20(NEW.id%2C%201)%3B%0A">复制代码</button>
+          </div>
+        </div>
+        <pre><code class="language-sql"><span class="hljs-keyword">INSERT INTO</span> tilex_blog.link_notices (link_id, kind)
+<span class="hljs-keyword">VALUES</span> (NEW.id, <span class="hljs-number">1</span>);
+</code></pre>
+      </div>
+    
+<p>此外还有<code>INSERT ... SELECT</code>，用于把<strong>一个查询结果集</strong>插入到目标表中：</p>
+
+      <div class="md-editor-code" data-language="sql">
+        <div class="md-editor-code-head">
+          <div class="md-editor-code-flag" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="md-editor-code-action">
+            <span class="md-editor-code-lang">sql</span>
+            <button class="md-editor-copy-button" data-code="INSERT%20INTO%20tilex_blog.link_notices%20(link_id%2C%20kind)%0ASELECT%20NEW.id%2C%201%20FROM%20DUAL%0AWHERE%20NEW.source%20%3D%200%20AND%20NEW.status%20%3D%200%3B%0A">复制代码</button>
+          </div>
+        </div>
+        <pre><code class="language-sql"><span class="hljs-keyword">INSERT INTO</span> tilex_blog.link_notices (link_id, kind)
+<span class="hljs-keyword">SELECT</span> NEW.id, <span class="hljs-number">1</span> <span class="hljs-keyword">FROM</span> DUAL
+<span class="hljs-keyword">WHERE</span> NEW.source <span class="hljs-operator">=</span> <span class="hljs-number">0</span> <span class="hljs-keyword">AND</span> NEW.status <span class="hljs-operator">=</span> <span class="hljs-number">0</span>;
+</code></pre>
+      </div>
+    
+<p>两者目标表、目标列完全一样：</p>
+
+      <div class="md-editor-code" data-language="sql">
+        <div class="md-editor-code-head">
+          <div class="md-editor-code-flag" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="md-editor-code-action">
+            <span class="md-editor-code-lang">sql</span>
+            <button class="md-editor-copy-button" data-code="INSERT%20INTO%20tilex_blog.link_notices%20(link_id%2C%20kind)%0A">复制代码</button>
+          </div>
+        </div>
+        <pre><code class="language-sql"><span class="hljs-keyword">INSERT INTO</span> tilex_blog.link_notices (link_id, kind)
+</code></pre>
+      </div>
+    
+<p>区别只在于数据来源：</p>
+<ul>
+<li><code>VALUES</code>：直接给出一行值；</li>
+<li><code>SELECT</code>：先执行查询，再把查询结果插入。</li>
+</ul>
+<h2 id="另一个示例-收录后触发器创建待邮件通知数据"><a href="#另一个示例-收录后触发器创建待邮件通知数据" class="anchor-link">#</a> 另一个示例：收录后触发器创建待邮件通知数据</h2>
+<figure class="gallery gallery--single"><img src="https://oss.tilex.world/d/blog-images/2026/12/25/image-20261225194957693.png?sign=x3XdZlFl-6MIb-f6Khb195BtBbDpE-Eti77GQousI0I=:0" alt="image-20261225194957693"></figure>
+<p>当表 <code>friend_links</code> 中数据进行更新后触发，会往 <code>link_notices</code> 表中插入数据，后续后端会从 <code>link_notices</code> 表中查找数据，若 <code>link_notices</code> 表中存在 <code>status == 0(默认为0)</code> 的数据，此时会发送邮件</p>
+<p>触发条件：</p>
+<ol>
+<li><code>friend_links</code> 表更新了数据</li>
+</ol>
+
+      <div class="md-editor-code" data-language="SQL">
+        <div class="md-editor-code-head">
+          <div class="md-editor-code-flag" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="md-editor-code-action">
+            <span class="md-editor-code-lang">SQL</span>
+            <button class="md-editor-copy-button" data-code="UPDATE%20ON%20tilex_blog.friend_links%20FOR%20EACH%20ROW%0A">复制代码</button>
+          </div>
+        </div>
+        <pre><code class="language-SQL"><span class="hljs-keyword">UPDATE</span> <span class="hljs-keyword">ON</span> tilex_blog.friend_links <span class="hljs-keyword">FOR</span> <span class="hljs-keyword">EACH</span> <span class="hljs-type">ROW</span>
+</code></pre>
+      </div>
+    
+<ol start="2">
+<li>更新的数据是通过表单申请，且首次从待审核转为通过且留有邮箱时通知</li>
+</ol>
+
+      <div class="md-editor-code" data-language="sql">
+        <div class="md-editor-code-head">
+          <div class="md-editor-code-flag" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="md-editor-code-action">
+            <span class="md-editor-code-lang">sql</span>
+            <button class="md-editor-copy-button" data-code="WHERE%20OLD.source%20%3D%200%20AND%20NEW.source%20%3D%200%09%09--%20%E9%80%9A%E8%BF%87%E8%A1%A8%E5%8D%95%E7%94%B3%E8%AF%B7%0A%20%20AND%20OLD.status%20%3D%200%20AND%20NEW.status%20%3D%201%09%09--%20%E4%BB%8E%E5%BE%85%E5%AE%A1%E6%A0%B8%E7%8A%B6%E6%80%81%E6%9B%B4%E6%94%B9%E4%B8%BA%E9%80%9A%E8%BF%87%E7%8A%B6%E6%80%81%0A%20%20AND%20CHAR_LENGTH(TRIM(NEW.email))%20%3E%200%3B%09%09--%20%E7%95%99%E6%9C%89%E9%82%AE%E7%AE%B1%0A">复制代码</button>
+          </div>
+        </div>
+        <pre><code class="language-sql"><span class="hljs-keyword">WHERE</span> OLD.source <span class="hljs-operator">=</span> <span class="hljs-number">0</span> <span class="hljs-keyword">AND</span> NEW.source <span class="hljs-operator">=</span> <span class="hljs-number">0</span>		<span class="hljs-comment">-- 通过表单申请</span>
+  <span class="hljs-keyword">AND</span> OLD.status <span class="hljs-operator">=</span> <span class="hljs-number">0</span> <span class="hljs-keyword">AND</span> NEW.status <span class="hljs-operator">=</span> <span class="hljs-number">1</span>		<span class="hljs-comment">-- 从待审核状态更改为通过状态</span>
+  <span class="hljs-keyword">AND</span> <span class="hljs-keyword">CHAR_LENGTH</span>(<span class="hljs-built_in">TRIM</span>(NEW.email)) <span class="hljs-operator">&gt;</span> <span class="hljs-number">0</span>;		<span class="hljs-comment">-- 留有邮箱</span>
+</code></pre>
+      </div>
+    
+<h2 id="其它"><a href="#其它" class="anchor-link">#</a> 其它</h2>
+<figure class="gallery gallery--single"><img src="https://oss.tilex.world/d/blog-images/2026/12/25/image-20261225195652158.png?sign=wV-JEUKaEzykCpFh1gBteJgkmn03exW_lOC9vzFhbqs=:0" alt="image-20261225195652158"></figure>
+<blockquote>
+<p><a href="https://www.runoob.com/knowledge/databases-concepts/database-trigger.html">触发器的代价</a></p>
+<p>触发器在数据库里隐式运行，排查问题时要记得它的存在。更大的风险是递归：触发器更新的表又触发自己，就会无限循环，甚至拖垮数据库，维基百科明确提醒开发者避免这种写法。把复杂业务逻辑塞进触发器也会让行为难以追踪——它最适合的，还是审计、校验这类紧贴数据变更的小任务。</p>
+</blockquote>
+</div></div></div><!----></div><div class="article-footer" data-v-bf07352b=""><div class="article-footer__main" data-v-bf07352b=""><div class="article-footer__tags" aria-label="文章标签" data-v-bf07352b=""><!--[--><span class="article-footer__tag" data-v-bf07352b="">触发器</span><span class="article-footer__tag" data-v-bf07352b="">数据库_触发器</span><!--]--></div><button type="button" class="article-footer__download" data-v-bf07352b=""><span aria-hidden="true" data-v-bf07352b="">↓</span> 下载 Markdown </button></div></div><!----><button type="button" class="article-read__btn" aria-label="打开阅读导航" aria-haspopup="dialog" aria-controls="article-read-drawer" aria-expanded="false" data-v-bf07352b=""> 阅读导航 </button><!----></article><footer class="site-footer site-footer--article" data-v-bf07352b="" data-v-36b46c0e=""><div class="site-footer__content" data-v-36b46c0e=""><p class="site-footer__copyright" data-v-36b46c0e="">© 2026 Tilex Blog</p><p class="site-footer__motto" data-v-36b46c0e="">浮生世，片刻光阴</p></div></footer><!--]--></section></div><!--]--></main><!--]--><!--teleport start--><!--teleport end--><!--]--><!--v-if--></div></div>
+<script>window.__INITIAL_STATE__="{\"pinia\":{\"article\":{\"article\":{\"id\":80,\"title\":\"数据库触发器.md\",\"content\":\"# 数据库触发器\\n\\n触发器，当数据库中表或数据发生变化时，自动触发\\n\\n由两个核心元素组成：\\n\\n- 触发条件：什么时候触发？\\n- 执行逻辑：触发后执行什么？\\n\\n## 背景：友链模块自动记录邮件通知数据\\n\\n在当前的博客中，友链填写了申请表单后，数据库中友链表会记录这条数据，而另外一个邮件通知表则是通过触发器自动生成数据的\\n\\n![image-20261225191117578](\u002Fblog-backup\u002Fblog-images\u002F2026\u002F12\u002F25\u002Fimage-20261225191117578.png)\\n\\n- `friend_links`，保存友链业务数据。\\n- `link_notices`，保存邮件通知任务。\\n\\n## 使用触发器\\n\\n运行下方的 sql 即可创建触发器\\n\\n```sql\\nCREATE TRIGGER tilex_blog.trg_link_apply\\nAFTER INSERT ON tilex_blog.friend_links\\nFOR EACH ROW\\nINSERT INTO tilex_blog.link_notices (link_id, kind)\\nSELECT NEW.id, 1 FROM DUAL\\nWHERE NEW.source = 0 AND NEW.status = 0;\\n```\\n\\n![image-20261225191933306](\u002Fblog-backup\u002Fblog-images\u002F2026\u002F12\u002F25\u002Fimage-20261225191933306.png)\\n\\n## 基本语法\\n\\n```sql\\nCREATE TRIGGER trigger_name                       -- 创建触发器：指定触发器名称\\n{BEFORE | AFTER} {INSERT | UPDATE | DELETE}       -- 触发时机与触发事件\\nON table_name                                     -- 监听的表：哪张表变化了会触发？\\nFOR EACH ROW                                      -- 行级触发器：每影响一行执行一次\\nBEGIN\\n    -- 触发器逻辑\\n    -- NEW.column：引用新值；OLD.column：引用旧值\\nEND;\\n```\\n\\n在 触发器 中通常会使用，`old`、`new`，AI 在编写触发器代码时会补充 `DUAL`，那么各自表示什么呢？\\n\\n```sql\\nCREATE TRIGGER tilex_blog.trg_link_apply\\nAFTER INSERT ON tilex_blog.friend_links\\nFOR EACH ROW\\nINSERT INTO tilex_blog.link_notices (link_id, kind)\\nSELECT NEW.id, 1 FROM DUAL\\t\\t\\t\\t\\t-- new 表示什么？\\nWHERE NEW.source = 0 AND NEW.status = 0;\\t-- new 表示什么？\\n```\\n\\n1. `old`和`new` 与触发更改的行数据有关，如：若有用户提交了一条友链申请，`friend_links ` 表会产生以下记录\\n\\n| id   | name       | email                                       | source | status |\\n| ---- | ---------- | ------------------------------------------- | ------ | ------ |\\n| 1001 | 小明的博客 | [demo@example.com](mailto:demo@example.com) | 0      | 0      |\\n\\n此时，触发器中的 `new` 便表示这行数据，与 `old` 的区别是：\\n\\n- `NEW` 表示 `friend_links` 表中**新插入\u002F更新后的那一行**；\\n- `OLD` 表示 `friend_links` 表中**更新前\u002F删除前的那一行**。\\n\\n两者都是触发条件监听的表 `friend_links` 新插入行的列值，与执行时 `link_notices` 表无关；在不同事件下两者可用性存在差别：\\n\\n| 事件     | `NEW`                                | `OLD`                                |\\n| :------- | :----------------------------------- | :----------------------------------- |\\n| `INSERT` | 可用，表示新插入行                   | **不可用**                           |\\n| `UPDATE` | 可用，表示更新后新行（更新后的数据） | 可用，表示更新前旧行（更新前的数据） |\\n| `DELETE` | **不可用**                           | 可用，表示被删除行                   |\\n\\n当前触发器是 `AFTER INSERT` 后触发，所以只有 `NEW`，没有 `OLD`\\n\\n2. `DUAL` 是一个虚拟表，通常可以省略，AI 编写触发器代码时为了满足 `SELECT ... FROM ...` 的写法时，一般会补上\\n\\n## `INSERT ... SELECT`  写法\\n\\n触发器的执行逻辑是：\\n\\n```sql\\n-- CREATE TRIGGER tilex_blog.trg_link_apply\\n-- AFTER INSERT ON tilex_blog.friend_links\\n-- FOR EACH ROW\\nINSERT INTO tilex_blog.link_notices (link_id, kind)\\nSELECT NEW.id, 1 FROM DUAL\\nWHERE NEW.source = 0 AND NEW.status = 0;\\n```\\n\\n`inset` 语句常见的写法是：**`INSERT ... VALUES`**，用于插入**明确的一行常量或变量值**：\\n\\n```sql\\nINSERT INTO tilex_blog.link_notices (link_id, kind)\\nVALUES (NEW.id, 1);\\n```\\n\\n此外还有`INSERT ... SELECT`，用于把**一个查询结果集**插入到目标表中：\\n\\n```sql\\nINSERT INTO tilex_blog.link_notices (link_id, kind)\\nSELECT NEW.id, 1 FROM DUAL\\nWHERE NEW.source = 0 AND NEW.status = 0;\\n```\\n\\n两者目标表、目标列完全一样：\\n\\n```sql\\nINSERT INTO tilex_blog.link_notices (link_id, kind)\\n```\\n\\n区别只在于数据来源：\\n\\n- `VALUES`：直接给出一行值；\\n- `SELECT`：先执行查询，再把查询结果插入。\\n\\n## 另一个示例：收录后触发器创建待邮件通知数据\\n\\n![image-20261225194957693](https:\u002F\u002Foss.tilex.world\u002Fd\u002Fblog-images\u002F2026\u002F12\u002F25\u002Fimage-20261225194957693.png?sign=x3XdZlFl-6MIb-f6Khb195BtBbDpE-Eti77GQousI0I=:0)\\n\\n当表 `friend_links` 中数据进行更新后触发，会往 `link_notices` 表中插入数据，后续后端会从 `link_notices` 表中查找数据，若 `link_notices` 表中存在 `status == 0(默认为0)` 的数据，此时会发送邮件\\n\\n触发条件：\\n\\n1.  `friend_links` 表更新了数据\\n```SQL\\nUPDATE ON tilex_blog.friend_links FOR EACH ROW\\n```\\n\\n2. 更新的数据是通过表单申请，且首次从待审核转为通过且留有邮箱时通知\\n\\n```sql\\nWHERE OLD.source = 0 AND NEW.source = 0\\t\\t-- 通过表单申请\\n  AND OLD.status = 0 AND NEW.status = 1\\t\\t-- 从待审核状态更改为通过状态\\n  AND CHAR_LENGTH(TRIM(NEW.email)) \u003E 0;\\t\\t-- 留有邮箱\\n```\\n\\n## 其它\\n\\n![image-20261225195652158](https:\u002F\u002Foss.tilex.world\u002Fd\u002Fblog-images\u002F2026\u002F12\u002F25\u002Fimage-20261225195652158.png?sign=wV-JEUKaEzykCpFh1gBteJgkmn03exW_lOC9vzFhbqs=:0)\\n\\n\u003E [触发器的代价](https:\u002F\u002Fwww.runoob.com\u002Fknowledge\u002Fdatabases-concepts\u002Fdatabase-trigger.html)\\n\u003E\\n\u003E 触发器在数据库里隐式运行，排查问题时要记得它的存在。更大的风险是递归：触发器更新的表又触发自己，就会无限循环，甚至拖垮数据库，维基百科明确提醒开发者避免这种写法。把复杂业务逻辑塞进触发器也会让行为难以追踪——它最适合的，还是审计、校验这类紧贴数据变更的小任务。\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\",\"status\":1,\"statusName\":\"已发布\",\"createdAt\":\"2026-12-25 20:05:11\",\"updatedAt\":\"2026-12-26 15:06:47\",\"tags\":[{\"id\":131,\"name\":\"触发器\"},{\"id\":132,\"name\":\"数据库_触发器\"}]}}}}"</script>
+  
+
+</body></html>
