@@ -5,9 +5,199 @@
   <link rel="self" type="application/atom+xml" href="https://janfeise.github.io/blog-backup/atom.xml" />
   <subtitle>浮生世，片刻光阴</subtitle>
   <id>https://janfeise.github.io/blog-backup/</id>
-  <updated>2026-12-26T07:06:47Z</updated>
+  <updated>2026-12-31T01:47:20Z</updated>
   <dc:creator>Tilex</dc:creator>
-  <dc:date>2026-12-26T07:06:47Z</dc:date>
+  <dc:date>2026-12-31T01:47:20Z</dc:date>
+  <entry>
+    <title>2026年终总结：为毕业和就业奔波的一年.md</title>
+    <link rel="alternate" href="https://janfeise.github.io/blog-backup/article/81" />
+    <author>
+      <name>Tilex</name>
+    </author>
+    <id>https://janfeise.github.io/blog-backup/article/81</id>
+    <updated>2026-12-31T01:47:20Z</updated>
+    <published>2026-12-30T08:37:13Z</published>
+    <content type="text/markdown"># 2026年终总结：为毕业和就业奔波的一年
+
+年末，掀起了写年终总结的浪潮，我原本没打算写，大学生活嘛，总觉得没太多值得记录的
+
+但昨晚睡前却思绪翻涌，发现想写的还不少；又想到以后上了班，日子怕是过得更快，一晃又到了年底，兴许还是那句「没什么好记的」
+
+不妨趁现在，写一写
+
+大致梳理下来，2026 年从主线来看，是为明年的毕业和就业做准备的一年；支线也不少，和小侄儿逛成都、捣腾博客、看看书、追追番，诸如此类
+
+## 主线：为毕业和就业做准备的一年
+
+![image-20261230130127751](/blog-backup/blog-images/2026/12/30/image-20261230130127751.png)
+
+2026年，大部分时间都花在了实习和求职上
+
+3月初开学，忙赶着写简历，然后刷 BOSS直聘投简历，找实习；经历了下半年的秋招，再回头来看，上半年能找到一份前端开发的实习，运气是真不错
+
+那时我认为，AI 可以写代码，但业务需要人去处理，程序员的岗位怎会大规模减少呢？
+
+后来才意识到，决定一个岗位存亡的，从来不是在岗人员，而是老板或者公司
+
+当 AI 可以提高效率时，假如原本需要4个人才能完成的工作，如今靠1个人加上AI便能完成，那么站在老板的角度，又有多少理由继续养着一个4人的团队呢?
+
+不过，实习总归顺利完成了
+
+至于秋招，大多是石沉大海了，双非想进央国企，在学历方面还是不太够得着
+
+成都、绵阳、贵州、泸州、重庆、昆明、广东、长沙 等地的央国企，几乎投了个遍，有计算机相关岗位、学历要求又符合的，前前后后投递了 151 份简历
+
+有些投了完便没了音讯，有些则是在做完测评、AI面试和笔试后，便没了下文
+
+回顾了一下秋招的时间线，大致是 9 月份重新写了一版简历（多版），把实习内容写进去了，然后开始零零散散的投递，10月集中投递了一阵子，11月有事耽搁了半个月，到了12月中旬，索性躺平了
+
+明年春招再找吧
+
+今年秋招期间，虽是奔着就业去的，但却被其它事情打断了，回过头来看，倒也白白消耗了不少时间
+
+## 支线：和小侄儿逛成都
+
+![IMG_20261230_135751](/blog-backup/blog-images/2026/12/30/IMG_20261230_135751.jpg)
+
+![image-20261230144543531](/blog-backup/blog-images/2026/12/30/image-20261230144543531.png)
+
+![image-20261230144551917](/blog-backup/blog-images/2026/12/30/image-20261230144551917.png)
+
+8 月 14 日，实习结束
+
+在学校闲了一周，捣腾了几天博客，随后便和我家小侄儿逛起了成都，一直玩到 9 月初
+
+这期间，一起去了遇见未来潮玩运动馆、成都极地海洋公园、熊猫基地等地
+
+## 支线：博客
+
+今年倒是花了不少时间捣腾博客
+
+4 月用 Vue 重写了博客，后来又陆陆续续换了套技术方案，添了些功能，连主题也重新捣腾了一番。折腾到现在，博客总算有了个比较满意的模样，往后有什么想法，再慢慢添吧
+
+让 AI 统计了一下今年的博客开发情况：
+
+| 统计项目         | 统计结果           |
+| ---------------- | ------------------ |
+| 年度代码提交次数 | 60 次              |
+| 有代码提交的天数 | 32 天              |
+| 涉及开发的月份   | 6 个月             |
+| 周末提交次数     | 20 次              |
+| 最长连续提交     | 5 天               |
+| 单日最高提交     | 8 次（7 月 20 日） |
+| 最活跃月份       | 8 月（20 次）      |
+| 年度首次提交     | 4 月 5 日          |
+| 年度最后一次提交 | 12 月 30 日        |
+| 累计新增代码     | 56,656 行          |
+| 累计删除代码     | 13,920 行          |
+| 净新增代码       | 42,736 行          |
+| 年初至今变更文件 | 554 个             |
+
+博客开发历程：
+
+| 月份     | 提交次数 | 活跃天数 | 主要开发内容                                                 |
+| -------- | -------- | -------- | ------------------------------------------------------------ |
+| 4 月     | 3        | 2        | 使用 Vue 重写博客（第一版是原生js完成的），接入 Remark42 评论系统 |
+| 7 月     | 14       | 3        | 迁移至 Vite SSG 静态站点生成方案，完善首页卡片、文章分页、图片预览、文章目录，引入霞鹜文楷字体 |
+| 8 月     | 20       | 13       | 开发文章归档、Markdown 原文下载、RSS 订阅，适配移动端，完善后台鉴权及 GitHub 灾备方案 |
+| 9 月     | 12       | 6        | 开发「空间」模块，支持图文动态发布及按年月筛选，完善搜索、访问统计及后端日志 |
+| 10 月    | 8        | 5        | 更新「青苔」主题，开发文章标签，统一文章详情页布局，重做 404 页面，实现图片分层视差效果，评论系统迁移至 Twikoo |
+| 12 月    | 3        | 3        | 优化文章详情页，修复目录显示问题，开发友链模块、在线申请及后台审核功能 |
+| **合计** | **60**   | **32**   | **主站、管理后台及后端服务持续迭代**                         |
+
+一些有趣的数据：
+
+- 全年有 **90%** 的提交集中在 7 至 10 月。
+- 有 **1/3** 的提交发生在周末。
+- 最喜欢在星期一提交代码，共计 16 次，&lt;u&gt;星期四&lt;/u&gt;最少，仅 2 次。
+- 最早的一次提交在早上 08:26，最晚的一次在晚上 23:34。
+- 8 月 14 日实习结束，当天便开始捣腾博客，一直持续到 8 月 18 日，创下全年最长连续提交记录。
+- 8 月 17 日给友链页面放了个「正在开发中」的占位页，直到 12 月 30 日才提交友链模块的实现，前后相隔 **135 天**。
+
+## 其它：阅读
+
+![Screenshot_20261230_133908_com.tencent.weread](/blog-backup/blog-images/2026/12/30/Screenshot_20261230_133908_com.tencent.weread.jpg)
+
+![Screenshot_20261230_133715_md.obsidian](/blog-backup/blog-images/2026/12/30/Screenshot_20261230_133715_md.obsidian.jpg)
+
+实习时，每天单程通勤要花上 1 小时 15 分钟。从地铁首站一路坐到倒数第二站，出了地铁，还得骑上一段共享单车才能到公司
+
+好在地铁是直达的，中途不用换乘，坐上去便有了约 40 分钟的空闲时间，索性找些书来看
+
+零零散散，看了以下几本书：
+- 《写给青少年的中国历史》吕思勉（已读完）
+- 《黄金时代》王小波（只读完了同名篇目《黄金时代》，合集中的其余篇目尚未读）
+- 《中国通史》（未读完）
+- 《人间草木》汪曾祺（未读完）
+
+## 其它：动漫
+
+![image-20261230134657168](/blog-backup/blog-images/2026/12/30/image-20261230134657168.png)
+
+![image-20261230134728248](/blog-backup/blog-images/2026/12/30/image-20261230134728248.png)
+
+![image-20261230134825157](/blog-backup/blog-images/2026/12/30/image-20261230134825157.png)
+
+![image-20261230134837530](/blog-backup/blog-images/2026/12/30/image-20261230134837530.png)
+
+![image-20261230134910848](/blog-backup/blog-images/2026/12/30/image-20261230134910848.png)
+
+![image-20261230135133377](/blog-backup/blog-images/2026/12/30/image-20261230135133377.png)
+
+![image-20261230135220912](/blog-backup/blog-images/2026/12/30/image-20261230135220912.png)
+
+今年好看的动漫还挺多，不过我看的有些是老番了
+
+每周六依旧期待着《凡人修仙传》的更新，除此之外，还陆陆续续追完了以下几部动漫：
+
+- 《无职转生》第三季（上）
+- 《药屋少女的呢喃》第一、二季
+- 《元气少女缘结神》第一季
+- 《伪恋》第一、二季
+
+大致能回忆起的动漫有这些
+
+## 想法：大学、计算机与工作
+
+转眼间，大学生活也快到尾声了
+
+回过头来看，刚上大学时还是个电脑小白，如今倒也能独立做些软件开发，前前后后也做了不少项目；平时有什么想法，闲暇时也能让自己动手捣腾捣腾
+
+单就这一点而言，感觉还是挺不错的
+
+可惜的是，作为一名计算机科班学生，这几年学的、做的，大多还是些应用层面的东西；对计网，操作系统等，仍停留在浅薄的层面，一知半解
+
+硬件方面，算是模了模 C51，STM32 单片机的门槛，但没有实际做过项目；硬件设备倒是陆陆续续买了些，至今还放在家里，没怎么用，未来或许也会捣腾捣腾硬件
+
+![Screenshot_20261230_142735_com.taobao.taobao](/blog-backup/blog-images/2026/12/30/Screenshot_20261230_142735_com.taobao.taobao.jpg)
+
+至于工作，反而不是那么忧心
+
+毕竟，「用舍由时，行藏在我，袖手何妨闲处看」
+
+只管做就是了，大学已接近尾声，剩下的时间能做点什么便做点什么吧
+
+## 预见 2027
+
+![image-20261230143031951](/blog-backup/blog-images/2026/12/30/image-20261230143031951.png)
+
+2027 年上半年，大致能预见自己会做些什么
+
+- **1 月至 5 月初**，忙毕业设计、写论文，并准备春招
+- **5 月至 6 月底**，毕业答辩，本科生涯就此结束
+
+至于 7 月，或许会是一个转折点
+
+&gt; 进厂，毕业了总归得找份工作。到那时，可能也没在从事计算机这个行业了，倘若不再从事这一行，闲暇时继续捣腾捣腾博客，或者，捣腾捣腾硬件？
+
+## 想做的事
+
+快放寒假了，想给博客加一个「菜谱」的页面，回家做饭时，顺手记录记录
+
+（开新坑中……）</content>
+    <dc:creator>Tilex</dc:creator>
+    <dc:date>2026-12-30T08:37:13Z</dc:date>
+  </entry>
   <entry>
     <title>数据库触发器.md</title>
     <link rel="alternate" href="https://janfeise.github.io/blog-backup/article/80" />
@@ -138,7 +328,7 @@ INSERT INTO tilex_blog.link_notices (link_id, kind)
 
 ## 另一个示例：收录后触发器创建待邮件通知数据
 
-![image-20261225194957693](https://oss.tilex.world/d/blog-images/2026/12/25/image-20261225194957693.png?sign=x3XdZlFl-6MIb-f6Khb195BtBbDpE-Eti77GQousI0I=:0)
+![image-20261225194957693](/blog-backup/blog-images/2026/12/25/image-20261225194957693.png)
 
 当表 `friend_links` 中数据进行更新后触发，会往 `link_notices` 表中插入数据，后续后端会从 `link_notices` 表中查找数据，若 `link_notices` 表中存在 `status == 0(默认为0)` 的数据，此时会发送邮件
 
@@ -159,7 +349,7 @@ WHERE OLD.source = 0 AND NEW.source = 0		-- 通过表单申请
 
 ## 其它
 
-![image-20261225195652158](https://oss.tilex.world/d/blog-images/2026/12/25/image-20261225195652158.png?sign=wV-JEUKaEzykCpFh1gBteJgkmn03exW_lOC9vzFhbqs=:0)
+![image-20261225195652158](/blog-backup/blog-images/2026/12/25/image-20261225195652158.png)
 
 &gt; [触发器的代价](https://www.runoob.com/knowledge/databases-concepts/database-trigger.html)
 &gt;
@@ -988,7 +1178,7 @@ Spring AOP 底层主要通过 JDK 动态代理和 CGLIB 动态代理实现，`@T
       <name>Tilex</name>
     </author>
     <id>https://janfeise.github.io/blog-backup/article/76</id>
-    <updated>2026-10-30T06:41:49Z</updated>
+    <updated>2026-12-30T08:36:09Z</updated>
     <published>2026-10-28T17:51:41Z</published>
     <content type="text/markdown"># 兰州三日
 
@@ -1126,7 +1316,7 @@ Spring AOP 底层主要通过 JDK 动态代理和 CGLIB 动态代理实现，`@T
 
 - 走天桥
 - 绕路，在非十字路口处过马路
-- 走地铁
+- 走地下通道
 
 ![image-20261029012155737](/blog-backup/blog-images/2026/10/29/image-20261029012155737.png)
 
@@ -8769,65 +8959,5 @@ Windows 电脑建立还原点，电脑出现问题时直接还原（但已登录
 ![image-20260813223457649](/blog-backup/blog-images/2026/08/13/image-20260813223457649.png)</content>
     <dc:creator>Tilex</dc:creator>
     <dc:date>2026-08-13T07:00:52Z</dc:date>
-  </entry>
-  <entry>
-    <title>小心 onDrive：自动同步个人文件到工作电脑.md</title>
-    <link rel="alternate" href="https://janfeise.github.io/blog-backup/article/60" />
-    <author>
-      <name>Tilex</name>
-    </author>
-    <id>https://janfeise.github.io/blog-backup/article/60</id>
-    <updated>2026-10-02T08:18:43Z</updated>
-    <published>2026-08-12T06:49:08Z</published>
-    <content type="text/markdown"># 小心 onDrive：自动同步个人文件到工作电脑
-
-&gt; 背景：在公司中，我的工作电脑上竟然出现了我的个人文件，瞬间惊悚，因为我并不记得什么时候将个人的文件放置在工作电脑上&#x1f628;&#x1f628;&#x1f628;
-
-如何发现的？当时我想查看电脑桌面的文件分布，通过 `win + r` 打开 powershell 输入了下面的命令：
-
-```powershell
- Get-ChildItem -Recurse -Depth 2
-```
-
-当前所在的路径：
-
-&gt; 并不是桌面，`win + r` 默认打开的位置不是桌面，不过那时我并没有注意到
-
-```powershell
- C:\Users\admin&gt;
-```
-
-竟然发现了，在路径 ` C:\Users\admin\OneDrive\文档` 中存在我的个人的文档
-
-印象中我并没有登录过onDrive，唯一的登录便是 edge，可能是在 edge 登录后，onDrive 自动弹出，我忽略了，点击登录
-
-```
-工作电脑登录 Edge 浏览器
-        ↓
-登录的是个人 Microsoft Account
-        ↓
-Windows / Microsoft 应用已经知道这个账户
-        ↓
-之后 OneDrive 自动启动或弹出登录提示
-        ↓
-OneDrive 推荐/预填同一个 Microsoft Account
-        ↓
-当时没有特别注意，并点击了“登录 / 下一步 / 开始备份”等操作
-        ↓
-OneDrive 建立 Personal 账户
-        ↓
-C:\Users\admin\OneDrive
-成为个人 OneDrive 同步目录
-        ↓
-个人云端文件开始出现在工作电脑
-```
-
-发现后便打开 onDrive，在设置中取消了与此电脑的关联，然后便是卸载了
-
-![image-20260812221702443](/blog-backup/blog-images/2026/08/12/image-20260812221702443.png)
-
-&gt; 卸载：快捷键 win + i，点击应用 -&gt; 卸载 -&gt; 卸载 onDrive</content>
-    <dc:creator>Tilex</dc:creator>
-    <dc:date>2026-08-12T06:49:08Z</dc:date>
   </entry>
 </feed>
